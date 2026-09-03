@@ -74,8 +74,10 @@ const activateMole = () => {
         }, 500);
     }    
     else if (totalTime == null) {
+        document.querySelector("button").style.display = "inline";
         totalTime = new Date() - startTime;
         spriteList.push(new Tractor(totalTime));
+        document.querySelector("#pointage").value = totalTime;
     }
 }
 
