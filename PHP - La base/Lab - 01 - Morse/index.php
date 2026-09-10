@@ -1,3 +1,8 @@
+<?php
+	require_once("action/indexAction.php");
+	$data = execute();
+?>
+
 <!DOCTYPE html>
 <html lang="fr">
 	<head>
@@ -13,6 +18,18 @@
 				Outil de conversion Morse-ASCII
 
 				<!-- À compléter -->
+				<form method="POST" action="indexAction.php">
+					<div style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px;">
+						<label for="message">Message a traduire : </label>
+						<textarea id="message" name="message-traduire" rows="1" cols="40"><?= $data["messageTraduit"] ?></textarea>
+					</div>
+
+					<div style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px;">
+						<label for="message">Message traduit : </label>
+						<textarea id="message" name="message-traduit" rows="1" cols="40"><?= $data["messageTraduit"]; ?></textarea>
+					</div>
+					<button type="submit">Envoyer</button>
+				</form>
 			</h1>
 		</div>
 		<footer>
