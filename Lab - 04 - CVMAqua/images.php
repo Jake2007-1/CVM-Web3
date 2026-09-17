@@ -4,10 +4,9 @@
 	$action = new ImagesAction();
 	$data = $action->execute();
 
+	$pageTitle = "Galerie photos";
 	require_once("partial/header.php");
 ?>
-
-
 <div id="page-images">
 	<ul>
 		<li>
@@ -40,3 +39,5 @@
 <script type="text/javascript">
 	$('#page-images a').lightBox();
 </script>				
+<?php
+	require_once("partial/footer.php");
