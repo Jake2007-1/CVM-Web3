@@ -1,0 +1,15 @@
+import { createRoot } from 'react-dom/client'
+import { BrowserRouter, Route, Routes } from "react-router";
+
+import Index from './pages/index'
+import Contact from './pages/contact';
+import Produit from './pages/produits';
+createRoot(document.getElementById('root')).render(
+    <BrowserRouter>
+        <Routes>
+            <Route path="/" element={<Index />} />
+            <Route path="/contact" element={<Contact />} />
+            <Route path="/produits" element={<Produit />} />
+        </Routes>
+    </BrowserRouter>
+)
