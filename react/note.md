@@ -8,3 +8,4 @@ public: tout ce qui est externe à react (mettre images de cartes là dedans)
 ne jamais écrire class il faut className
 npm install tailwindcss @tailwindcss/vite
 npm audit pour voir s'il y a un problème de dépendance
+mettre les cards dans assets si il y en a pas beaucoup si il y a beaucoup mettre dans public

@@ -11,7 +11,7 @@ export default function Index() {
   }
 
   return  <SiteLayout title="Acceuil" patate={style} color="red">
-            <h1 onClick={handleClick}>Index</h1>
+            <h1 onClick={handleClick}>Bienvenu</h1>
             <img src={logo} alt="Logo du site" />
             <img src="/favicon.svg" alt="" />
             <Button onClick={() => handleClick(1)}>Cliquz-moi!!!</Button>
