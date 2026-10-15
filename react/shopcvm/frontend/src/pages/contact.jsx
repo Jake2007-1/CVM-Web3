@@ -1,3 +1,4 @@
+import MovingSquare from "../components/moving-square";
 import SiteLayout from "../layout/site-layout";
 
 export default function Contact() {
@@ -10,6 +11,6 @@ export default function Contact() {
 
   return  <SiteLayout title="Contact">
             <h1 onClick={handleClick}>Contact</h1>
-            
+            <MovingSquare></MovingSquare>
           </SiteLayout>
 }
