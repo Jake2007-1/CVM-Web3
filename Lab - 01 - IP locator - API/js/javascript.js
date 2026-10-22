@@ -25,13 +25,10 @@ const animateLock = (resolve, reject) => {
             resolve();
         }
     }
-
     tick();
 }
 
 const lookupIp = ipAddress => {
-    // À compléter
-
     let formData = new FormData();
     formData.append("ipAdress", ipAddress);
 
